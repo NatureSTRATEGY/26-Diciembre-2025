@@ -1,0 +1,250 @@
+/* ================================
+   NATURE STRATEGY – CSS CORPORATIVO
+   Consultora Legal y Técnica Ambiental
+   ================================ */
+
+/* Variables institucionales */
+:root {
+  --primary: #1f7a5a;      /* Verde estratégico */
+  --secondary: #0f3d2e;    /* Verde ejecutivo oscuro */
+  --accent: #c8a951;       /* Dorado sobrio */
+  --light: #f4f7f6;
+  --dark: #1b1b1b;
+  --gray: #5f6b66;
+}
+
+/* Reset base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--light);
+  color: var(--dark);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* ================================
+   HEADER / HERO
+   ================================ */
+header {
+  background: linear-gradient(135deg, var(--secondary), var(--primary));
+  color: #ffffff;
+  padding: 80px 10%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+nav h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+nav ul li a:hover {
+  opacity: 1;
+}
+
+.hero {
+  max-width: 720px;
+}
+
+.hero h2 {
+  font-size: 2.7rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  margin-bottom: 35px;
+}
+
+/* Botón institucional */
+.btn-primary {
+  display: inline-block;
+  background-color: var(--accent);
+  color: var(--dark);
+  padding: 14px 36px;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #b8983f;
+  transform: translateY(-2px);
+}
+
+/* ================================
+   SECCIONES GENERALES
+   ================================ */
+section {
+  padding: 90px 10%;
+}
+
+.section-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 20px;
+}
+
+.section-subtitle {
+  max-width: 720px;
+  color: var(--gray);
+  margin-bottom: 55px;
+}
+
+/* ================================
+   SERVICIOS
+   ================================ */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 38px 32px;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+  transition: all 0.35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  color: var(--secondary);
+  margin-bottom: 14px;
+}
+
+.service-card p {
+  font-size: 0.96rem;
+  color: var(--gray);
+}
+
+/* ================================
+   SOBRE NOSOTROS
+   ================================ */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about p {
+  margin-bottom: 18px;
+  color: var(--gray);
+}
+
+/* Valores */
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 26px;
+}
+
+.value {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.05);
+}
+
+.value h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.value p {
+  font-size: 0.95rem;
+  color: var(--gray);
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+footer {
+  background-color: var(--secondary);
+  color: #ffffff;
+  text-align: center;
+  padding: 45px 10%;
+}
+
+footer p {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+@media (max-width: 900px) {
+  header,
+  section {
+    padding: 65px 8%;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    gap: 20px;
+  }
+
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
